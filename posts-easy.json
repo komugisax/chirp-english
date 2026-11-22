@@ -6957,6 +6957,582 @@
           "translation": "雲のおかげで少し日陰になったね。"
         }
       ]
+    },
+    {
+      "id": "v484-e-001",
+      "category": "easy",
+      "author": "Alto Fox",
+      "avatar": "🦊",
+      "text": "My sax squeaked!",
+      "translation": "サックスがキーッと鳴った！",
+      "replies": [
+        {
+          "id": "v484-e-001-r1",
+          "author": "Mika Reed",
+          "text": "Try again!",
+          "translation": "もう一度やってみて！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-002",
+      "category": "easy",
+      "author": "Alto Fox",
+      "avatar": "🦊",
+      "text": "I need a break.",
+      "translation": "休憩が必要だ。",
+      "replies": [
+        {
+          "id": "v484-e-002-r1",
+          "author": "Tenor Turtle",
+          "text": "Take your time.",
+          "translation": "焦らなくていいよ。"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-003",
+      "category": "easy",
+      "author": "Alto Fox",
+      "avatar": "🦊",
+      "text": "I love this song.",
+      "translation": "この曲が大好き。",
+      "replies": [
+        {
+          "id": "v484-e-003-r1",
+          "author": "Jazz Cat",
+          "text": "Me too!",
+          "translation": "僕も！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-004",
+      "category": "easy",
+      "author": "Alto Fox",
+      "avatar": "🦊",
+      "text": "My strap feels good.",
+      "translation": "ストラップが快適だよ。",
+      "replies": [
+        {
+          "id": "v484-e-004-r1",
+          "author": "Baritone Bear",
+          "text": "That is important!",
+          "translation": "それは大事だね！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-005",
+      "category": "easy",
+      "author": "Alto Fox",
+      "avatar": "🦊",
+      "text": "I played one song.",
+      "translation": "1曲吹いたよ。",
+      "replies": [
+        {
+          "id": "v484-e-005-r1",
+          "author": "Bookish Fox",
+          "text": "Great job!",
+          "translation": "よくやったね！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-006",
+      "category": "easy",
+      "author": "Alto Fox",
+      "avatar": "🦊",
+      "text": "Practice was fun today.",
+      "translation": "今日の練習は楽しかった。",
+      "replies": [
+        {
+          "id": "v484-e-006-r1",
+          "author": "Soprano Star",
+          "text": "Keep playing!",
+          "translation": "吹き続けよう！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-007",
+      "category": "easy",
+      "author": "Soprano Star",
+      "avatar": "🌟",
+      "text": "My sax is small.",
+      "translation": "私のサックスは小さい。",
+      "replies": [
+        {
+          "id": "v484-e-007-r1",
+          "author": "Baritone Bear",
+          "text": "Mine is big!",
+          "translation": "僕のは大きいよ！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-008",
+      "category": "easy",
+      "author": "Soprano Star",
+      "avatar": "🌟",
+      "text": "This note is high.",
+      "translation": "この音は高い。",
+      "replies": [
+        {
+          "id": "v484-e-008-r1",
+          "author": "Tenor Turtle",
+          "text": "You can do it!",
+          "translation": "君ならできるよ！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-009",
+      "category": "easy",
+      "author": "Soprano Star",
+      "avatar": "🌟",
+      "text": "I need a tuner.",
+      "translation": "チューナーが必要だ。",
+      "replies": [
+        {
+          "id": "v484-e-009-r1",
+          "author": "Mika Reed",
+          "text": "I have one.",
+          "translation": "持ってるよ。"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-010",
+      "category": "easy",
+      "author": "Soprano Star",
+      "avatar": "🌟",
+      "text": "I like soft music.",
+      "translation": "静かな音楽が好き。",
+      "replies": [
+        {
+          "id": "v484-e-010-r1",
+          "author": "Clara Strings",
+          "text": "Me too.",
+          "translation": "私も。"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-011",
+      "category": "easy",
+      "author": "Soprano Star",
+      "avatar": "🌟",
+      "text": "That song was beautiful.",
+      "translation": "あの曲は美しかった。",
+      "replies": [
+        {
+          "id": "v484-e-011-r1",
+          "author": "Lily Pop",
+          "text": "I loved it!",
+          "translation": "私も大好き！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-012",
+      "category": "easy",
+      "author": "Soprano Star",
+      "avatar": "🌟",
+      "text": "I will practice slowly.",
+      "translation": "ゆっくり練習するよ。",
+      "replies": [
+        {
+          "id": "v484-e-012-r1",
+          "author": "Alto Fox",
+          "text": "Good idea!",
+          "translation": "いい考え！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-013",
+      "category": "easy",
+      "author": "Baritone Bear",
+      "avatar": "🐻",
+      "text": "My sax is heavy.",
+      "translation": "僕のサックスは重い。",
+      "replies": [
+        {
+          "id": "v484-e-013-r1",
+          "author": "Alto Fox",
+          "text": "It looks heavy!",
+          "translation": "重そうだね！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-014",
+      "category": "easy",
+      "author": "Baritone Bear",
+      "avatar": "🐻",
+      "text": "I love low notes.",
+      "translation": "低い音が大好き。",
+      "replies": [
+        {
+          "id": "v484-e-014-r1",
+          "author": "Jazz Cat",
+          "text": "They sound great!",
+          "translation": "いい音だね！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-015",
+      "category": "easy",
+      "author": "Baritone Bear",
+      "avatar": "🐻",
+      "text": "My case is big.",
+      "translation": "ケースが大きい。",
+      "replies": [
+        {
+          "id": "v484-e-015-r1",
+          "author": "Soprano Star",
+          "text": "Very big!",
+          "translation": "とても大きいね！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-016",
+      "category": "easy",
+      "author": "Baritone Bear",
+      "avatar": "🐻",
+      "text": "I need the elevator.",
+      "translation": "エレベーターが必要だ。",
+      "replies": [
+        {
+          "id": "v484-e-016-r1",
+          "author": "Tenor Turtle",
+          "text": "Good idea!",
+          "translation": "いい考え！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-017",
+      "category": "easy",
+      "author": "Baritone Bear",
+      "avatar": "🐻",
+      "text": "The band sounds good.",
+      "translation": "バンドの音がいいね。",
+      "replies": [
+        {
+          "id": "v484-e-017-r1",
+          "author": "Mika Reed",
+          "text": "Thanks to you!",
+          "translation": "君のおかげだよ！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-018",
+      "category": "easy",
+      "author": "Baritone Bear",
+      "avatar": "🐻",
+      "text": "I played today.",
+      "translation": "今日は演奏したよ。",
+      "replies": [
+        {
+          "id": "v484-e-018-r1",
+          "author": "Bookish Fox",
+          "text": "I want to listen!",
+          "translation": "聴きたいな！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-019",
+      "category": "easy",
+      "author": "Lost in My 20s",
+      "avatar": "🧭",
+      "text": "I found a bakery.",
+      "translation": "パン屋を見つけた。",
+      "replies": [
+        {
+          "id": "v484-e-019-r1",
+          "author": "Rosie Pan",
+          "text": "What did you buy?",
+          "translation": "何を買ったの？"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-020",
+      "category": "easy",
+      "author": "Lost in My 20s",
+      "avatar": "🧭",
+      "text": "I have a plan.",
+      "translation": "計画があるんだ。",
+      "replies": [
+        {
+          "id": "v484-e-020-r1",
+          "author": "Wise Owl",
+          "text": "Tell me more.",
+          "translation": "もっと教えて。"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-021",
+      "category": "easy",
+      "author": "Lost in My 20s",
+      "avatar": "🧭",
+      "text": "Today was busy.",
+      "translation": "今日は忙しかった。",
+      "replies": [
+        {
+          "id": "v484-e-021-r1",
+          "author": "Office Ghost",
+          "text": "Same here.",
+          "translation": "こっちもだよ。"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-022",
+      "category": "easy",
+      "author": "Tiny Dragon",
+      "avatar": "🐉",
+      "text": "My tea is hot.",
+      "translation": "お茶が熱い。",
+      "replies": [
+        {
+          "id": "v484-e-022-r1",
+          "author": "Rosie Pan",
+          "text": "Be careful!",
+          "translation": "気をつけて！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-023",
+      "category": "easy",
+      "author": "Tiny Dragon",
+      "avatar": "🐉",
+      "text": "I feel sleepy.",
+      "translation": "眠いな。",
+      "replies": [
+        {
+          "id": "v484-e-023-r1",
+          "author": "Sleepy Cat",
+          "text": "Me too!",
+          "translation": "私も！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-024",
+      "category": "easy",
+      "author": "Tiny Dragon",
+      "avatar": "🐉",
+      "text": "I found my cup.",
+      "translation": "カップを見つけた。",
+      "replies": [
+        {
+          "id": "v484-e-024-r1",
+          "author": "Coffee Goblin",
+          "text": "Tea time!",
+          "translation": "お茶の時間！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-025",
+      "category": "easy",
+      "author": "Monday Survivor",
+      "avatar": "😵",
+      "text": "It is Monday.",
+      "translation": "月曜日だ。",
+      "replies": [
+        {
+          "id": "v484-e-025-r1",
+          "author": "Office Ghost",
+          "text": "We can do it.",
+          "translation": "頑張ろう。"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-026",
+      "category": "easy",
+      "author": "Monday Survivor",
+      "avatar": "😵",
+      "text": "I need coffee.",
+      "translation": "コーヒーが必要。",
+      "replies": [
+        {
+          "id": "v484-e-026-r1",
+          "author": "Coffee Goblin",
+          "text": "Coming right up!",
+          "translation": "ただいま！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-027",
+      "category": "easy",
+      "author": "Monday Survivor",
+      "avatar": "😵",
+      "text": "Work is done!",
+      "translation": "仕事が終わった！",
+      "replies": [
+        {
+          "id": "v484-e-027-r1",
+          "author": "Mellow Moon",
+          "text": "Time to rest!",
+          "translation": "休む時間だね！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-028",
+      "category": "easy",
+      "author": "Office Ghost",
+      "avatar": "👻",
+      "text": "I have a meeting.",
+      "translation": "会議がある。",
+      "replies": [
+        {
+          "id": "v484-e-028-r1",
+          "author": "Monday Survivor",
+          "text": "Good luck!",
+          "translation": "頑張って！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-029",
+      "category": "easy",
+      "author": "Office Ghost",
+      "avatar": "👻",
+      "text": "My desk is clean.",
+      "translation": "机がきれいだ。",
+      "replies": [
+        {
+          "id": "v484-e-029-r1",
+          "author": "Wise Owl",
+          "text": "Nice work.",
+          "translation": "いいね。"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-030",
+      "category": "easy",
+      "author": "Office Ghost",
+      "avatar": "👻",
+      "text": "I am going home.",
+      "translation": "帰るところ。",
+      "replies": [
+        {
+          "id": "v484-e-030-r1",
+          "author": "Mellow Moon",
+          "text": "Get some rest!",
+          "translation": "ゆっくり休んで！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-031",
+      "category": "easy",
+      "author": "Sax Problems",
+      "avatar": "🎷",
+      "text": "My reed is dry.",
+      "translation": "リードが乾いてる。",
+      "replies": [
+        {
+          "id": "v484-e-031-r1",
+          "author": "Mika Reed",
+          "text": "Wet it first.",
+          "translation": "まず湿らせて。"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-032",
+      "category": "easy",
+      "author": "Sax Problems",
+      "avatar": "🎷",
+      "text": "That note is hard.",
+      "translation": "その音は難しい。",
+      "replies": [
+        {
+          "id": "v484-e-032-r1",
+          "author": "Tenor Turtle",
+          "text": "Go slowly.",
+          "translation": "ゆっくりやろう。"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-033",
+      "category": "easy",
+      "author": "Sax Problems",
+      "avatar": "🎷",
+      "text": "I need new reeds.",
+      "translation": "新しいリードが必要。",
+      "replies": [
+        {
+          "id": "v484-e-033-r1",
+          "author": "Jazz Cat",
+          "text": "Me too!",
+          "translation": "僕も！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-034",
+      "category": "easy",
+      "author": "Night Owl",
+      "avatar": "🌙",
+      "text": "It is late.",
+      "translation": "もう遅い。",
+      "replies": [
+        {
+          "id": "v484-e-034-r1",
+          "author": "Sleepy Cat",
+          "text": "Go to bed!",
+          "translation": "寝よう！"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-035",
+      "category": "easy",
+      "author": "Night Owl",
+      "avatar": "🌙",
+      "text": "I see the moon.",
+      "translation": "月が見える。",
+      "replies": [
+        {
+          "id": "v484-e-035-r1",
+          "author": "Mellow Moon",
+          "text": "It is beautiful.",
+          "translation": "きれいだね。"
+        }
+      ]
+    },
+    {
+      "id": "v484-e-036",
+      "category": "easy",
+      "author": "Night Owl",
+      "avatar": "🌙",
+      "text": "I love quiet nights.",
+      "translation": "静かな夜が好き。",
+      "replies": [
+        {
+          "id": "v484-e-036-r1",
+          "author": "Wise Owl",
+          "text": "So do I.",
+          "translation": "私もだよ。"
+        }
+      ]
     }
   ]
 }
