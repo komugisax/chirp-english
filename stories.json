@@ -1,5 +1,5 @@
 {
-  "version": "4.7",
+  "version": "4.9.0",
   "arcs": [
     {
       "id": "rosie",
@@ -1658,6 +1658,728 @@
           ]
         }
       ]
+    },
+    {
+      "id": "fox",
+      "name": "One Small Step 🎷",
+      "intro": "One Small Step 🎷",
+      "startDay": 28,
+      "everyDays": 1,
+      "episodes": [
+        {
+          "id": "s49-fox-01",
+          "author": "Bookish Fox",
+          "text": "I read three books about saxophone playing, but my notes still squeak.",
+          "translation": "サックスの本を3冊読んだけど、まだ音がキーキーする。",
+          "easyText": "My sax still squeaks.",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-01-r1",
+              "author": "Alto Fox",
+              "text": "Try a lesson!",
+              "translation": "レッスンを受けてみて！",
+              "easyText": "Try a lesson!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-02",
+          "author": "Bookish Fox",
+          "text": "Several of you suggested lessons. Maybe I should find a teacher.",
+          "translation": "何人かがレッスンを勧めてくれた。先生を探そうかな。",
+          "easyText": "I need a teacher.",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-02-r1",
+              "author": "Soprano Star",
+              "text": "A teacher can help.",
+              "translation": "先生なら助けてくれるよ。",
+              "easyText": "A teacher can help.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-03",
+          "author": "Bookish Fox",
+          "text": "I stood outside a music school for ten minutes. Then I finally went in.",
+          "translation": "音楽教室の前に10分立っていた。やっと中に入った。",
+          "easyText": "I went inside!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-03-r1",
+              "author": "Baritone Bear",
+              "text": "That took courage!",
+              "translation": "勇気を出したね！",
+              "easyText": "That took courage!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-04",
+          "author": "Bookish Fox",
+          "text": "My first lesson was today. We worked on breathing and making a steady sound.",
+          "translation": "今日初レッスン。呼吸と安定した音を練習した。",
+          "easyText": "My first lesson!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-04-r1",
+              "author": "Mika Reed",
+              "text": "Start with long notes.",
+              "translation": "ロングトーンから始めよう。",
+              "easyText": "Start with long notes.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-05",
+          "author": "Bookish Fox",
+          "text": "I played a clear note today. I wanted to tell everyone!",
+          "translation": "今日はきれいな音が出た。みんなに伝えたかった！",
+          "easyText": "My note sounded good!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-05-r1",
+              "author": "Tenor Turtle",
+              "text": "Keep it up!",
+              "translation": "その調子！",
+              "easyText": "Keep it up!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-06",
+          "author": "Bookish Fox",
+          "text": "My fingers and tongue refuse to work together.",
+          "translation": "指と舌が一緒に動いてくれない。",
+          "easyText": "This is hard!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-06-r1",
+              "author": "Jazz Cat",
+              "text": "Practice slowly.",
+              "translation": "ゆっくり練習して。",
+              "easyText": "Practice slowly.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-07",
+          "author": "Bookish Fox",
+          "text": "I can play a short melody now without stopping.",
+          "translation": "短いメロディーを止まらず吹けるようになった。",
+          "easyText": "I can play a tune!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-07-r1",
+              "author": "Clara Strings",
+              "text": "That is real progress.",
+              "translation": "ちゃんと進歩してるね。",
+              "easyText": "That is real progress.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-08",
+          "author": "Bookish Fox",
+          "text": "My teacher told me about a small student recital. There is a short slot for beginners.",
+          "translation": "先生が小さな発表会を教えてくれた。初心者向けの短い枠がある。",
+          "easyText": "A recital is coming!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-08-r1",
+              "author": "Lily Pop",
+              "text": "How exciting!",
+              "translation": "楽しみだね！",
+              "easyText": "How exciting!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-09",
+          "author": "Bookish Fox",
+          "text": "Is it too soon for me to play in front of people?",
+          "translation": "人前で吹くにはまだ早すぎるかな？",
+          "easyText": "Am I ready?",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-09-r1",
+              "author": "Wise Owl",
+              "text": "You can start small.",
+              "translation": "小さな一歩からでいいよ。",
+              "easyText": "You can start small.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-10",
+          "author": "Bookish Fox",
+          "text": "Thank you for all your encouragement. My teacher says we can choose an easy piece.",
+          "translation": "応援ありがとう。先生が簡単な曲を選べると言ってくれた。",
+          "easyText": "Thank you, everyone!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-10-r1",
+              "author": "Sunny Bloom",
+              "text": "You can do it!",
+              "translation": "君ならできるよ！",
+              "easyText": "You can do it!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-11",
+          "author": "Bookish Fox",
+          "text": "I signed up! The recital is in two weeks.",
+          "translation": "申し込んだ！発表会は2週間後。",
+          "easyText": "I signed up!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-11-r1",
+              "author": "Mika Reed",
+              "text": "Enjoy your practice!",
+              "translation": "練習を楽しんで！",
+              "easyText": "Enjoy your practice!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-12",
+          "author": "Bookish Fox",
+          "text": "One week left. I am practicing the tricky part slowly.",
+          "translation": "あと1週間。難しい部分をゆっくり練習している。",
+          "easyText": "One week left!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-12-r1",
+              "author": "Baritone Bear",
+              "text": "Take your time.",
+              "translation": "焦らずにね。",
+              "easyText": "Take your time.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-13",
+          "author": "Bookish Fox",
+          "text": "I made a few mistakes on stage, but I took a breath and finished my piece!",
+          "translation": "舞台で少し間違えたけど、息を整えて最後まで吹いた！",
+          "easyText": "I did it!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-13-r1",
+              "author": "Soprano Star",
+              "text": "You did great!",
+              "translation": "よくやったね！",
+              "easyText": "You did great!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-fox-14",
+          "author": "Bookish Fox",
+          "text": "Yesterday was a big day. Today I am looking for my next piece of music.",
+          "translation": "昨日は大きな一日だった。今日は次の曲を探している。",
+          "easyText": "What should I play next?",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-fox-14-r1",
+              "author": "Jazz Cat",
+              "text": "Play something you love.",
+              "translation": "好きな曲を吹こう。",
+              "easyText": "Play something you love.",
+              "delay": 5000
+            }
+          ]
+        }
+      ],
+      "offsets": [
+        0,
+        1,
+        3,
+        6,
+        9,
+        12,
+        15,
+        17,
+        18,
+        19,
+        20,
+        27,
+        34,
+        35
+      ],
+      "clock": "elapsed"
+    },
+    {
+      "id": "bloom",
+      "name": "Flowers for the Station 🌻",
+      "intro": "Flowers for the Station 🌻",
+      "startDay": 28,
+      "everyDays": 1,
+      "episodes": [
+        {
+          "id": "s49-bloom-01",
+          "author": "Sunny Bloom",
+          "text": "The station square looks bare. Could we bring some flowers to it?",
+          "translation": "駅前広場が寂しい。花を置けないかな？",
+          "easyText": "I want flowers here.",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-01-r1",
+              "author": "Garden Snail",
+              "text": "That sounds lovely.",
+              "translation": "素敵だね。",
+              "easyText": "That sounds lovely.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-02",
+          "author": "Sunny Bloom",
+          "text": "I have ideas, but no team and no plan. Where do I start?",
+          "translation": "案はあるけど仲間も計画もない。何から始めよう？",
+          "easyText": "Where do I start?",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-02-r1",
+              "author": "Wise Owl",
+              "text": "Ask who owns the square.",
+              "translation": "広場の所有者を聞いてみて。",
+              "easyText": "Ask who owns the square.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-03",
+          "author": "Sunny Bloom",
+          "text": "I asked the station staff. They said the town manages the square.",
+          "translation": "駅員さんに聞いた。広場は町が管理しているそう。",
+          "easyText": "The town manages it.",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-03-r1",
+              "author": "Ollie",
+              "text": "Try the town office.",
+              "translation": "役所に行ってみて。",
+              "easyText": "Try the town office.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-04",
+          "author": "Sunny Bloom",
+          "text": "At the town office, I learned that we need approval before placing planters.",
+          "translation": "役所で、植木鉢を置く前に承認が必要と知った。",
+          "easyText": "We need permission.",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-04-r1",
+              "author": "Bookish Fox",
+              "text": "What do they need?",
+              "translation": "何が必要なの？",
+              "easyText": "What do they need?",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-05",
+          "author": "Sunny Bloom",
+          "text": "They asked for a site plan, clear walking space, and someone responsible for watering.",
+          "translation": "配置図、通行スペース、水やり責任者が必要と言われた。",
+          "easyText": "We need a plan.",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-05-r1",
+              "author": "Wise Owl",
+              "text": "Keep the paths clear.",
+              "translation": "通路を空けよう。",
+              "easyText": "Keep the paths clear.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-06",
+          "author": "Sunny Bloom",
+          "text": "I submitted a plan with a budget and a maintenance schedule. Now I wait.",
+          "translation": "予算と管理予定を添えた計画を提出。返事を待つ。",
+          "easyText": "I sent the plan.",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-06-r1",
+              "author": "Ollie",
+              "text": "Good luck!",
+              "translation": "うまくいくといいね！",
+              "easyText": "Good luck!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-07",
+          "author": "Sunny Bloom",
+          "text": "The town approved our plan, with conditions. We must keep the entrance clear and check the pots regularly.",
+          "translation": "条件付きで承認された。入口を空け、鉢を定期点検する。",
+          "easyText": "We got permission!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-07-r1",
+              "author": "Chloe Spark",
+              "text": "I can make a poster!",
+              "translation": "ポスター作れるよ！",
+              "easyText": "I can make a poster!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-08",
+          "author": "Sunny Bloom",
+          "text": "We are looking for volunteers to plant and water flowers.",
+          "translation": "花植えと水やりのボランティア募集中。",
+          "easyText": "Can you help us?",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-08-r1",
+              "author": "Bookish Fox",
+              "text": "I can help!",
+              "translation": "手伝えるよ！",
+              "easyText": "I can help!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-09",
+          "author": "Sunny Bloom",
+          "text": "Chloe made a poster. We will put it only on approved noticeboards.",
+          "translation": "クロエがポスターを作った。許可された掲示板だけに貼る。",
+          "easyText": "Our poster is ready.",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-09-r1",
+              "author": "Chloe Spark",
+              "text": "Let us spread the word.",
+              "translation": "みんなに知らせよう。",
+              "easyText": "Let us spread the word.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-10",
+          "author": "Sunny Bloom",
+          "text": "Rosie offered some pots, and a neighbor offered seeds.",
+          "translation": "ロージーが鉢を、近所の人が種を提供してくれた。",
+          "easyText": "We have pots and seeds.",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-10-r1",
+              "author": "Rosie Pan",
+              "text": "I can bring the pots.",
+              "translation": "鉢を持っていくよ。",
+              "easyText": "I can bring the pots.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-11",
+          "author": "Sunny Bloom",
+          "text": "Some seeds need warmer weather. We will choose suitable plants and use a few seedlings with buds.",
+          "translation": "暖かい時期が必要な種もある。適した植物とつぼみ付きの苗を使う。",
+          "easyText": "Let us choose suitable plants.",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-11-r1",
+              "author": "Garden Snail",
+              "text": "Check the sunlight too.",
+              "translation": "日当たりも確認して。",
+              "easyText": "Check the sunlight too.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-12",
+          "author": "Sunny Bloom",
+          "text": "We have tools, a watering rota, and a contact person for the town office.",
+          "translation": "道具、水やり当番、役所への連絡担当がそろった。",
+          "easyText": "We are ready!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-12-r1",
+              "author": "Ollie",
+              "text": "See you there!",
+              "translation": "現地で会おう！",
+              "easyText": "See you there!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-13",
+          "author": "Sunny Bloom",
+          "text": "We planted the flowers today. The paths are clear, and everyone helped.",
+          "translation": "今日花を植えた。通路も空いていて、みんなが協力した。",
+          "easyText": "We did it together!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-13-r1",
+              "author": "Rosie Pan",
+              "text": "Thank you, everyone!",
+              "translation": "みんなありがとう！",
+              "easyText": "Thank you, everyone!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-14",
+          "author": "Sunny Bloom",
+          "text": "The seedlings look healthy. We are checking the soil before watering.",
+          "translation": "苗は元気そう。水やり前に土を確認している。",
+          "easyText": "They are growing!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-14-r1",
+              "author": "Garden Snail",
+              "text": "Look after them well.",
+              "translation": "大切に育ててね。",
+              "easyText": "Look after them well.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-bloom-15",
+          "author": "Sunny Bloom",
+          "text": "The first buds have opened! Two weeks ago, this was just a row of pots.",
+          "translation": "最初のつぼみが開いた！2週間前は鉢が並んでいただけだった。",
+          "easyText": "The flowers are blooming!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-bloom-15-r1",
+              "author": "Bookish Fox",
+              "text": "What a lovely square!",
+              "translation": "素敵な広場だね！",
+              "easyText": "What a lovely square!",
+              "delay": 5000
+            }
+          ]
+        }
+      ],
+      "offsets": [
+        0,
+        3,
+        6,
+        9,
+        13,
+        17,
+        23,
+        26,
+        29,
+        32,
+        33,
+        34,
+        35,
+        42,
+        49
+      ],
+      "clock": "elapsed"
+    },
+    {
+      "id": "christmas",
+      "name": "Chirp Christmas 2026 🎄",
+      "intro": "Chirp Christmas 2026 🎄",
+      "startDay": 28,
+      "everyDays": 1,
+      "episodes": [
+        {
+          "id": "s49-christmas-01",
+          "author": "Mika Reed",
+          "text": "December is here! I am looking forward to the holidays.",
+          "translation": "12月だ！年末の休暇が楽しみ。",
+          "easyText": "December is here!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-christmas-01-r1",
+              "author": "Sunny Bloom",
+              "text": "I love the lights.",
+              "translation": "イルミネーションが好き。",
+              "easyText": "I love the lights.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-christmas-02",
+          "author": "Mika Reed",
+          "text": "I am choosing some Christmas songs to play.",
+          "translation": "演奏するクリスマス曲を選んでいる。",
+          "easyText": "Let us play Christmas songs!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-christmas-02-r1",
+              "author": "Jazz Cat",
+              "text": "Count me in!",
+              "translation": "私も参加する！",
+              "easyText": "Count me in!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-christmas-03",
+          "author": "Mika Reed",
+          "text": "Rosie is planning a holiday menu. I wonder what she will make.",
+          "translation": "ロージーが特別メニューを考えている。何を作るかな。",
+          "easyText": "What is on the menu?",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-christmas-03-r1",
+              "author": "Rosie Pan",
+              "text": "Warm soup and pie!",
+              "translation": "温かいスープとパイ！",
+              "easyText": "Warm soup and pie!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-christmas-04",
+          "author": "Mika Reed",
+          "text": "I still need to wrap a present for a friend.",
+          "translation": "友達へのプレゼントをまだ包まないと。",
+          "easyText": "I need to wrap a gift.",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-christmas-04-r1",
+              "author": "Chloe Spark",
+              "text": "I have some ribbon.",
+              "translation": "リボンがあるよ。",
+              "easyText": "I have some ribbon.",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-christmas-05",
+          "author": "Mika Reed",
+          "text": "Happy Christmas Eve! I hope you have a peaceful evening.",
+          "translation": "クリスマスイブおめでとう！穏やかな夜を。",
+          "easyText": "Happy Christmas Eve!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-christmas-05-r1",
+              "author": "Nova Orbit",
+              "text": "Enjoy your evening!",
+              "translation": "夜を楽しんで！",
+              "easyText": "Enjoy your evening!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-christmas-06",
+          "author": "Mika Reed",
+          "text": "Merry Christmas to everyone who celebrates! Wishing you a lovely day.",
+          "translation": "お祝いするみんな、メリークリスマス！素敵な一日を。",
+          "easyText": "Merry Christmas!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-christmas-06-r1",
+              "author": "Lily Pop",
+              "text": "Happy holidays!",
+              "translation": "楽しい休暇を！",
+              "easyText": "Happy holidays!",
+              "delay": 5000
+            }
+          ]
+        },
+        {
+          "id": "s49-christmas-07",
+          "author": "Mika Reed",
+          "text": "Thank you for sharing the holiday with us. Time to rest!",
+          "translation": "一緒に休日を過ごしてくれてありがとう。休もう！",
+          "easyText": "Thank you, everyone!",
+          "category": "story",
+          "replies": [
+            {
+              "id": "s49-christmas-07-r1",
+              "author": "Coffee Goblin",
+              "text": "Time for coffee.",
+              "translation": "コーヒーの時間だ。",
+              "easyText": "Time for coffee.",
+              "delay": 5000
+            }
+          ]
+        }
+      ],
+      "offsets": [
+        0,
+        6,
+        13,
+        19,
+        23,
+        24,
+        25
+      ],
+      "clock": "calendar",
+      "year": 2026,
+      "month": 12
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "version": "4.8.3",
+  "version": "4.9.0",
   "posts": [
     {
       "id": "p001",
@@ -10629,6 +10629,13 @@
           "author": "Mika Reed",
           "text": "We have all been there. Try a slower breath.",
           "translation": "みんな経験あるよ。もっとゆっくり息を入れてみて。"
+        },
+        {
+          "id": "v484-n-001-v49-r2",
+          "author": "Jazz Cat",
+          "text": "I hope the next warm-up is smoother.",
+          "translation": "次のウォームアップはうまくいくといいね。",
+          "delay": 3600000
         }
       ]
     },
@@ -10645,6 +10652,13 @@
           "author": "Baritone Bear",
           "text": "Comfort matters, especially with a heavy sax!",
           "translation": "楽器が重いなら、特に快適さが大事だよ！"
+        },
+        {
+          "id": "v484-n-002-v49-r2",
+          "author": "Mika Reed",
+          "text": "A good strap makes practice more comfortable.",
+          "translation": "良いストラップだと練習が快適になるね。",
+          "delay": 86400000
         }
       ]
     },
@@ -10661,6 +10675,13 @@
           "author": "Bookish Fox",
           "text": "That gives me hope for my own practice!",
           "translation": "僕も練習を頑張れそう！"
+        },
+        {
+          "id": "v484-n-003-v49-r2",
+          "author": "Mika Reed",
+          "text": "What melody did you play?",
+          "translation": "何のメロディーを吹いたの？",
+          "delay": 90000
         }
       ]
     },
@@ -10677,6 +10698,13 @@
           "author": "Mika Reed",
           "text": "Soprano tuning keeps us humble.",
           "translation": "ソプラノの音程は謙虚な気持ちにさせてくれるね。"
+        },
+        {
+          "id": "v484-n-004-v49-r2",
+          "author": "Jazz Cat",
+          "text": "I check my tuning after warming up too.",
+          "translation": "私もウォームアップ後に音程を確認するよ。",
+          "delay": 3600000
         }
       ]
     },
@@ -10693,6 +10721,13 @@
           "author": "Clara Strings",
           "text": "Soft playing takes real control.",
           "translation": "小さな音で吹くには本当のコントロールが必要だよ。"
+        },
+        {
+          "id": "v484-n-005-v49-r2",
+          "author": "Mika Reed",
+          "text": "I love a gentle sound.",
+          "translation": "優しい音が好き。",
+          "delay": 86400000
         }
       ]
     },
@@ -10709,6 +10744,13 @@
           "author": "Jazz Cat",
           "text": "Write it down before you forget!",
           "translation": "忘れる前に書き留めて！"
+        },
+        {
+          "id": "v484-n-006-v49-r2",
+          "author": "Mika Reed",
+          "text": "Can you hum it for us?",
+          "translation": "鼻歌で聞かせてくれる？",
+          "delay": 90000
         }
       ]
     },
@@ -10725,6 +10767,13 @@
           "author": "Tenor Turtle",
           "text": "That case is bigger than mine!",
           "translation": "そのケースは僕のより大きいね！"
+        },
+        {
+          "id": "v484-n-007-v49-r2",
+          "author": "Mika Reed",
+          "text": "Stairs are no fun with a big case.",
+          "translation": "大きなケースで階段は大変だね。",
+          "delay": 3600000
         }
       ]
     },
@@ -10741,6 +10790,13 @@
           "author": "Jazz Cat",
           "text": "Your low notes make everyone sound better.",
           "translation": "君の低音でみんなの音がよくなるよ。"
+        },
+        {
+          "id": "v484-n-008-v49-r2",
+          "author": "Mika Reed",
+          "text": "The bass part matters so much.",
+          "translation": "低音パートは本当に大事。",
+          "delay": 86400000
         }
       ]
     },
@@ -10757,6 +10813,13 @@
           "author": "Nova Orbit",
           "text": "I would also like to meet this dinosaur.",
           "translation": "私もその恐竜に会ってみたい。"
+        },
+        {
+          "id": "v484-n-009-v49-r2",
+          "author": "Mika Reed",
+          "text": "A dinosaur that plays music!",
+          "translation": "音楽を演奏する恐竜だ！",
+          "delay": 90000
         }
       ]
     },

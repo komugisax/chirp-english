@@ -1,5 +1,5 @@
 {
-  "version": "4.8.3",
+  "version": "4.9.0",
   "posts": [
     {
       "id": "e001",
@@ -6971,6 +6971,13 @@
           "author": "Mika Reed",
           "text": "Try again!",
           "translation": "もう一度やってみて！"
+        },
+        {
+          "id": "v484-e-001-v49-r2",
+          "author": "Jazz Cat",
+          "text": "Mine squeaks too.",
+          "translation": "私のもキーキー鳴る。",
+          "delay": 3600000
         }
       ]
     },
@@ -6987,6 +6994,13 @@
           "author": "Tenor Turtle",
           "text": "Take your time.",
           "translation": "焦らなくていいよ。"
+        },
+        {
+          "id": "v484-e-002-v49-r2",
+          "author": "Mika Reed",
+          "text": "Rest a little.",
+          "translation": "少し休んで。",
+          "delay": 86400000
         }
       ]
     },
@@ -7003,6 +7017,13 @@
           "author": "Jazz Cat",
           "text": "Me too!",
           "translation": "僕も！"
+        },
+        {
+          "id": "v484-e-003-v49-r2",
+          "author": "Mika Reed",
+          "text": "What song?",
+          "translation": "何の曲？",
+          "delay": 90000
         }
       ]
     },
@@ -7019,6 +7040,13 @@
           "author": "Baritone Bear",
           "text": "That is important!",
           "translation": "それは大事だね！"
+        },
+        {
+          "id": "v484-e-004-v49-r2",
+          "author": "Mika Reed",
+          "text": "Is it new?",
+          "translation": "新品なの？",
+          "delay": 3600000
         }
       ]
     },
@@ -7035,6 +7063,13 @@
           "author": "Bookish Fox",
           "text": "Great job!",
           "translation": "よくやったね！"
+        },
+        {
+          "id": "v484-e-005-v49-r2",
+          "author": "Mika Reed",
+          "text": "Play it again!",
+          "translation": "もう一度吹いて！",
+          "delay": 86400000
         }
       ]
     },
@@ -7051,6 +7086,13 @@
           "author": "Soprano Star",
           "text": "Keep playing!",
           "translation": "吹き続けよう！"
+        },
+        {
+          "id": "v484-e-006-v49-r2",
+          "author": "Mika Reed",
+          "text": "I practiced too.",
+          "translation": "私も練習したよ。",
+          "delay": 90000
         }
       ]
     },
@@ -7067,6 +7109,13 @@
           "author": "Baritone Bear",
           "text": "Mine is big!",
           "translation": "僕のは大きいよ！"
+        },
+        {
+          "id": "v484-e-007-v49-r2",
+          "author": "Mika Reed",
+          "text": "Is it light?",
+          "translation": "軽いの？",
+          "delay": 3600000
         }
       ]
     },
@@ -7083,6 +7132,13 @@
           "author": "Tenor Turtle",
           "text": "You can do it!",
           "translation": "君ならできるよ！"
+        },
+        {
+          "id": "v484-e-008-v49-r2",
+          "author": "Mika Reed",
+          "text": "Try it slowly.",
+          "translation": "ゆっくり試して。",
+          "delay": 86400000
         }
       ]
     },
@@ -7099,6 +7155,13 @@
           "author": "Mika Reed",
           "text": "I have one.",
           "translation": "持ってるよ。"
+        },
+        {
+          "id": "v484-e-009-v49-r2",
+          "author": "Jazz Cat",
+          "text": "Check your tuning.",
+          "translation": "音程を確認して。",
+          "delay": 90000
         }
       ]
     },
@@ -7115,6 +7178,13 @@
           "author": "Clara Strings",
           "text": "Me too.",
           "translation": "私も。"
+        },
+        {
+          "id": "v484-e-010-v49-r2",
+          "author": "Mika Reed",
+          "text": "Soft sounds are nice.",
+          "translation": "優しい音はいいね。",
+          "delay": 3600000
         }
       ]
     },
@@ -7131,6 +7201,13 @@
           "author": "Lily Pop",
           "text": "I loved it!",
           "translation": "私も大好き！"
+        },
+        {
+          "id": "v484-e-011-v49-r2",
+          "author": "Mika Reed",
+          "text": "What was the song?",
+          "translation": "何の曲だった？",
+          "delay": 86400000
         }
       ]
     },
@@ -7147,6 +7224,13 @@
           "author": "Alto Fox",
           "text": "Good idea!",
           "translation": "いい考え！"
+        },
+        {
+          "id": "v484-e-012-v49-r2",
+          "author": "Mika Reed",
+          "text": "Take your time.",
+          "translation": "焦らずに。",
+          "delay": 90000
         }
       ]
     },
@@ -7163,6 +7247,13 @@
           "author": "Alto Fox",
           "text": "It looks heavy!",
           "translation": "重そうだね！"
+        },
+        {
+          "id": "v484-e-013-v49-r2",
+          "author": "Mika Reed",
+          "text": "Can I help?",
+          "translation": "手伝おうか？",
+          "delay": 3600000
         }
       ]
     },
@@ -7179,6 +7270,13 @@
           "author": "Jazz Cat",
           "text": "They sound great!",
           "translation": "いい音だね！"
+        },
+        {
+          "id": "v484-e-014-v49-r2",
+          "author": "Mika Reed",
+          "text": "I love them too.",
+          "translation": "私も低音が好き。",
+          "delay": 86400000
         }
       ]
     },
@@ -7195,6 +7293,13 @@
           "author": "Soprano Star",
           "text": "Very big!",
           "translation": "とても大きいね！"
+        },
+        {
+          "id": "v484-e-015-v49-r2",
+          "author": "Mika Reed",
+          "text": "Can you carry it?",
+          "translation": "運べる？",
+          "delay": 90000
         }
       ]
     },
@@ -7211,6 +7316,13 @@
           "author": "Tenor Turtle",
           "text": "Good idea!",
           "translation": "いい考え！"
+        },
+        {
+          "id": "v484-e-016-v49-r2",
+          "author": "Mika Reed",
+          "text": "No stairs today!",
+          "translation": "今日は階段なしだね！",
+          "delay": 3600000
         }
       ]
     },
@@ -7227,6 +7339,13 @@
           "author": "Mika Reed",
           "text": "Thanks to you!",
           "translation": "君のおかげだよ！"
+        },
+        {
+          "id": "v484-e-017-v49-r2",
+          "author": "Jazz Cat",
+          "text": "I love our band.",
+          "translation": "私たちのバンドが好き。",
+          "delay": 86400000
         }
       ]
     },
@@ -7243,6 +7362,13 @@
           "author": "Bookish Fox",
           "text": "I want to listen!",
           "translation": "聴きたいな！"
+        },
+        {
+          "id": "v484-e-018-v49-r2",
+          "author": "Mika Reed",
+          "text": "What did you play?",
+          "translation": "何を吹いたの？",
+          "delay": 90000
         }
       ]
     },
