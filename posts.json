@@ -6104,14 +6104,14 @@
           "id": "p47-000-0-r1",
           "author": "Coffee Goblin",
           "avatar": "☕",
-          "text": "Did you have something to drink with it?",
-          "translation": "一緒に何か飲んだ？"
+          "text": "Was the toast still edible?",
+          "translation": "トーストはまだ食べられた？"
         },
         {
           "id": "p47-000-0-r2",
           "author": "Ollie",
-          "text": "Now I want a snack!",
-          "translation": "私もおやつが欲しくなった！",
+          "text": "Time for a fresh slice!",
+          "translation": "新しい一枚を焼こう！",
           "delay": 129600000,
           "avatar": "💡"
         }
@@ -6129,8 +6129,8 @@
           "id": "p47-001-0-r1",
           "author": "Chloe Spark",
           "avatar": "💄",
-          "text": "That is a little adventure!",
-          "translation": "ちょっとした冒険だね！"
+          "text": "Warm bread smells wonderful.",
+          "translation": "焼きたてのパンはいい香りだよね。"
         }
       ]
     },
@@ -6146,8 +6146,8 @@
           "id": "p47-002-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "Tell us what happened next!",
-          "translation": "このあとどうなったか教えて！"
+          "text": "Tomorrow's lunch is sorted!",
+          "translation": "明日のお昼は決まりだね！"
         }
       ]
     },
@@ -6163,8 +6163,8 @@
           "id": "p47-003-0-r1",
           "author": "Rosie Pan",
           "avatar": "👩‍🍳",
-          "text": "Would you make it again?",
-          "translation": "また作ってみたい？"
+          "text": "What did you eat instead?",
+          "translation": "代わりに何を食べたの？"
         }
       ]
     },
@@ -6180,8 +6180,8 @@
           "id": "p47-004-0-r1",
           "author": "Coffee Goblin",
           "avatar": "☕",
-          "text": "That sounds like a nice break.",
-          "translation": "いい休憩になりそうだね。"
+          "text": "A pinch of salt might help.",
+          "translation": "塩をひとつまみ入れるといいかも。"
         }
       ]
     },
@@ -6197,8 +6197,8 @@
           "id": "p47-005-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "Now I want a snack!",
-          "translation": "私もおやつが欲しくなった！"
+          "text": "Were they sweet?",
+          "translation": "甘かった？"
         }
       ]
     },
@@ -6214,8 +6214,8 @@
           "id": "p47-006-0-r1",
           "author": "Jazz Cat",
           "avatar": "🐈",
-          "text": "Food stories are the best stories.",
-          "translation": "食べ物の話が一番好きだな。"
+          "text": "How will you take the first bite?",
+          "translation": "どうやって最初の一口を食べるの？"
         }
       ]
     },
@@ -6231,14 +6231,14 @@
           "id": "p47-007-0-r1",
           "author": "Tenor Turtle",
           "avatar": "🐢",
-          "text": "A little treat can brighten the day.",
-          "translation": "ちょっとしたごちそうで一日が明るくなるね。"
+          "text": "Your dog was hoping for a snack!",
+          "translation": "犬はおやつを期待していたんだね！"
         },
         {
           "id": "p47-007-0-r2",
           "author": "Coffee Goblin",
-          "text": "Did you have something to drink with it?",
-          "translation": "一緒に何か飲んだ？",
+          "text": "Did you pick it up in time?",
+          "translation": "間に合って拾えた？",
           "delay": 129600000,
           "avatar": "☕"
         }
@@ -6256,8 +6256,8 @@
           "id": "p47-008-0-r1",
           "author": "Bookish Fox",
           "avatar": "📚",
-          "text": "I would read a whole book about that.",
-          "translation": "それだけで本が一冊読めそう。"
+          "text": "Lucky you got the last box!",
+          "translation": "最後の一箱が買えてよかったね！"
         }
       ]
     },
@@ -6290,8 +6290,8 @@
           "id": "p47-010-0-r1",
           "author": "Chloe Spark",
           "avatar": "💄",
-          "text": "That is a little adventure!",
-          "translation": "ちょっとした冒険だね！"
+          "text": "Funny shapes are part of the fun.",
+          "translation": "面白い形も楽しみのうちだよ。"
         }
       ]
     },
@@ -6307,8 +6307,8 @@
           "id": "p47-011-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "Tell us what happened next!",
-          "translation": "このあとどうなったか教えて！"
+          "text": "Poor cereal!",
+          "translation": "かわいそうなシリアル！"
         }
       ]
     },
@@ -6324,8 +6324,8 @@
           "id": "p47-012-0-r1",
           "author": "Rosie Pan",
           "avatar": "👩‍🍳",
-          "text": "Would you make it again?",
-          "translation": "また作ってみたい？"
+          "text": "Yellow chairs sound cheerful.",
+          "translation": "黄色い椅子って明るい雰囲気だね。"
         }
       ]
     },
@@ -6341,8 +6341,8 @@
           "id": "p47-013-0-r1",
           "author": "Coffee Goblin",
           "avatar": "☕",
-          "text": "That sounds like a nice break.",
-          "translation": "いい休憩になりそうだね。"
+          "text": "Would you order it again?",
+          "translation": "またそれを注文する？"
         }
       ]
     },
@@ -6358,14 +6358,14 @@
           "id": "p47-014-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "Now I want a snack!",
-          "translation": "私もおやつが欲しくなった！"
+          "text": "Save some popcorn for me!",
+          "translation": "私にもポップコーンを残しておいて！"
         },
         {
           "id": "p47-014-0-r2",
           "author": "Mika Reed",
-          "text": "I got hungry reading this.",
-          "translation": "読んでたらお腹がすいてきた。",
+          "text": "Are you watching a movie?",
+          "translation": "映画を見ているの？",
           "delay": 129600000,
           "avatar": "🎷"
         }
@@ -6383,8 +6383,8 @@
           "id": "p47-015-0-r1",
           "author": "Sunny Bloom",
           "avatar": "🌻",
-          "text": "That sounds like a nice discovery.",
-          "translation": "いい発見だったみたいだね。"
+          "text": "What will you write first?",
+          "translation": "最初に何を書くの？"
         }
       ]
     },
@@ -6451,8 +6451,8 @@
           "id": "p47-019-0-r1",
           "author": "Mika Reed",
           "avatar": "🎷",
-          "text": "I love a good surprise at the shops.",
-          "translation": "お店で思いがけない発見があると嬉しい。"
+          "text": "Did you forget anything else?",
+          "translation": "ほかに何か忘れた？"
         }
       ]
     },
@@ -6468,8 +6468,8 @@
           "id": "p47-020-0-r1",
           "author": "Lily Pop",
           "avatar": "🎤",
-          "text": "That sounds fun!",
-          "translation": "楽しそう！"
+          "text": "What music is on the record?",
+          "translation": "どんな音楽が入っているレコードなの？"
         }
       ]
     },
@@ -6485,14 +6485,14 @@
           "id": "p47-021-0-r1",
           "author": "Bookish Fox",
           "avatar": "📚",
-          "text": "I love finding little shops.",
-          "translation": "小さなお店を見つけるのって好き。"
+          "text": "Who will you send it to?",
+          "translation": "誰に送るの？"
         },
         {
           "id": "p47-021-0-r2",
           "author": "Coffee Goblin",
-          "text": "Shopping can be its own little trip.",
-          "translation": "買い物って小さな旅みたいだよね。",
+          "text": "Getting a postcard is always nice.",
+          "translation": "絵はがきをもらうと嬉しいよね。",
           "delay": 129600000,
           "avatar": "☕"
         }
@@ -6527,8 +6527,8 @@
           "id": "p47-023-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "What did you choose in the end?",
-          "translation": "結局どれを選んだの？"
+          "text": "What kind of plant do you want?",
+          "translation": "どんな植物が欲しいの？"
         }
       ]
     },
@@ -6561,8 +6561,8 @@
           "id": "p47-025-0-r1",
           "author": "Rosie Pan",
           "avatar": "👩‍🍳",
-          "text": "I might visit that shop too.",
-          "translation": "私もそのお店に行こうかな。"
+          "text": "That's a useful skill!",
+          "translation": "役に立つ技術だね！"
         }
       ]
     },
@@ -6578,8 +6578,8 @@
           "id": "p47-026-0-r1",
           "author": "Mellow Moon",
           "avatar": "🌙",
-          "text": "Some days are like that.",
-          "translation": "そういう日もあるよね。"
+          "text": "So that's where the pens went!",
+          "translation": "ペンはそこにあったんだね！"
         }
       ]
     },
@@ -6595,8 +6595,8 @@
           "id": "p47-027-0-r1",
           "author": "Wise Owl",
           "avatar": "🦉",
-          "text": "Small steps are still progress.",
-          "translation": "小さな一歩も前進だよ。"
+          "text": "I hope it dries before tomorrow.",
+          "translation": "明日までに乾くといいね。"
         }
       ]
     },
@@ -6612,14 +6612,14 @@
           "id": "p47-028-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "That reminds me of yesterday.",
-          "translation": "昨日のことを思い出した。"
+          "text": "Fresh sheets feel wonderful.",
+          "translation": "洗いたてのシーツは気持ちいいよね。"
         },
         {
           "id": "p47-028-0-r2",
           "author": "Bookish Fox",
-          "text": "I know that kind of day.",
-          "translation": "そういう日ってあるよね。",
+          "text": "Sleep well tonight!",
+          "translation": "今夜はよく眠ってね！",
           "delay": 129600000,
           "avatar": "📚"
         }
@@ -6637,8 +6637,8 @@
           "id": "p47-029-0-r1",
           "author": "Bookish Fox",
           "avatar": "📚",
-          "text": "I hope tomorrow is a little easier.",
-          "translation": "明日は少し楽だといいね。"
+          "text": "What color will the flower be?",
+          "translation": "何色の花が咲くのかな？"
         }
       ]
     },
@@ -6671,8 +6671,8 @@
           "id": "p47-031-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "Did it go as planned?",
-          "translation": "予定どおりに進んだ？"
+          "text": "Fresh air makes a room feel nice.",
+          "translation": "新鮮な空気で部屋が気持ちよくなるね。"
         }
       ]
     },
@@ -6688,8 +6688,8 @@
           "id": "p47-032-0-r1",
           "author": "Rosie Pan",
           "avatar": "👩‍🍳",
-          "text": "I hope you get a break soon.",
-          "translation": "早く休憩できるといいね。"
+          "text": "Mystery solved!",
+          "translation": "謎が解けたね！"
         }
       ]
     },
@@ -6722,8 +6722,8 @@
           "id": "p47-034-0-r1",
           "author": "Coffee Goblin",
           "avatar": "☕",
-          "text": "Maybe a short break would help.",
-          "translation": "少し休むといいかも。"
+          "text": "Did the photo bring back memories?",
+          "translation": "その写真で思い出がよみがえった？"
         }
       ]
     },
@@ -6739,14 +6739,14 @@
           "id": "p47-035-0-r1",
           "author": "Mellow Moon",
           "avatar": "🌙",
-          "text": "Some days are like that.",
-          "translation": "そういう日もあるよね。"
+          "text": "Quiet streets sound peaceful.",
+          "translation": "静かな通りって落ち着きそう。"
         },
         {
           "id": "p47-035-0-r2",
           "author": "Rosie Pan",
-          "text": "Take care of yourself too.",
-          "translation": "自分のことも大切にね。",
+          "text": "Sometimes the longer route is nicer.",
+          "translation": "遠回りの方がいいこともあるよね。",
           "delay": 129600000,
           "avatar": "👩‍🍳"
         }
@@ -6764,8 +6764,8 @@
           "id": "p47-036-0-r1",
           "author": "Chloe Spark",
           "avatar": "💄",
-          "text": "That sounds like an interesting walk.",
-          "translation": "面白い散歩だったみたいだね。"
+          "text": "I'm glad another bus came soon.",
+          "translation": "すぐ次のバスが来てよかったね。"
         }
       ]
     },
@@ -6798,8 +6798,8 @@
           "id": "p47-038-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "What happened after that?",
-          "translation": "そのあとはどうなった？"
+          "text": "That sounds like a peaceful spot.",
+          "translation": "落ち着けそうな場所だね。"
         }
       ]
     },
@@ -6891,8 +6891,8 @@
           "id": "p47-043-0-r1",
           "author": "Jazz Cat",
           "avatar": "🐈",
-          "text": "The streets always have stories.",
-          "translation": "街にはいつも物語があるね。"
+          "text": "I wonder what kind of bird it was.",
+          "translation": "何の鳥だったんだろう。"
         }
       ]
     },
@@ -6908,8 +6908,8 @@
           "id": "p47-044-0-r1",
           "author": "Wise Owl",
           "avatar": "🦉",
-          "text": "It is good to notice small things.",
-          "translation": "小さなことに気づくのはいいね。"
+          "text": "A good view makes the climb worthwhile.",
+          "translation": "いい景色を見ると登ったかいがあるね。"
         }
       ]
     },
@@ -6925,8 +6925,8 @@
           "id": "p47-045-0-r1",
           "author": "Chloe Spark",
           "avatar": "💄",
-          "text": "That sounds like an interesting walk.",
-          "translation": "面白い散歩だったみたいだね。"
+          "text": "Tapping your foot helps keep time.",
+          "translation": "足で拍を取るとリズムを保ちやすいよ。"
         }
       ]
     },
@@ -6942,8 +6942,8 @@
           "id": "p47-046-0-r1",
           "author": "Jazz Cat",
           "avatar": "🐈",
-          "text": "Sounds like a good session.",
-          "translation": "いいセッションだったみたいだね。"
+          "text": "Do you know the name of the tune?",
+          "translation": "その曲の名前は知ってる？"
         }
       ]
     },
@@ -6959,8 +6959,8 @@
           "id": "p47-047-0-r1",
           "author": "Bookish Fox",
           "avatar": "📚",
-          "text": "I love hearing about practice.",
-          "translation": "練習の話を聞くのって好き。"
+          "text": "New strings can make a big difference.",
+          "translation": "新しい弦で音がかなり変わることがあるよね。"
         }
       ]
     },
@@ -6976,8 +6976,8 @@
           "id": "p47-048-0-r1",
           "author": "Bookish Fox",
           "avatar": "📚",
-          "text": "I love hearing about practice.",
-          "translation": "練習の話を聞くのって好き。"
+          "text": "Slow songs can be so expressive.",
+          "translation": "ゆっくりした曲は表情豊かに演奏できるよね。"
         }
       ]
     },
@@ -6993,14 +6993,14 @@
           "id": "p47-049-0-r1",
           "author": "Tenor Turtle",
           "avatar": "🐢",
-          "text": "Sometimes you just have to try again.",
-          "translation": "もう一度やってみるしかないときもあるね。"
+          "text": "I wonder who wrote those notes.",
+          "translation": "誰がその書き込みをしたんだろう。"
         },
         {
           "id": "p47-049-0-r2",
           "author": "Tenor Turtle",
-          "text": "A steady pace helps so much.",
-          "translation": "一定のペースがすごく役立つよ。",
+          "text": "Have you tried playing any of the songs?",
+          "translation": "どれか演奏してみた？",
           "delay": 129600000,
           "avatar": "🐢"
         }
@@ -7018,8 +7018,8 @@
           "id": "p47-050-0-r1",
           "author": "Tenor Turtle",
           "avatar": "🐢",
-          "text": "A steady pace helps so much.",
-          "translation": "一定のペースがすごく役立つよ。"
+          "text": "What made the drummer so amazing?",
+          "translation": "ドラマーのどんなところがすごかったの？"
         }
       ]
     },
@@ -7035,8 +7035,8 @@
           "id": "p47-051-0-r1",
           "author": "Tenor Turtle",
           "avatar": "🐢",
-          "text": "A steady pace helps so much.",
-          "translation": "一定のペースがすごく役立つよ。"
+          "text": "A new tempo can change the mood.",
+          "translation": "テンポを変えると雰囲気も変わるよね。"
         }
       ]
     },
@@ -7069,8 +7069,8 @@
           "id": "p47-053-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "What happened next?",
-          "translation": "そのあとどうなった？"
+          "text": "Did you try any instruments there?",
+          "translation": "そこで何か楽器を試奏した？"
         }
       ]
     },
@@ -7086,8 +7086,8 @@
           "id": "p47-054-0-r1",
           "author": "Mika Reed",
           "avatar": "🎷",
-          "text": "Now I want to practice too.",
-          "translation": "私も練習したくなってきた。"
+          "text": "You must have been really into the music.",
+          "translation": "すっかり音楽に夢中だったんだね。"
         }
       ]
     },
@@ -7120,14 +7120,14 @@
           "id": "p47-056-0-r1",
           "author": "Jazz Cat",
           "avatar": "🐈",
-          "text": "Sounds like a good session.",
-          "translation": "いいセッションだったみたいだね。"
+          "text": "What do you like about the character?",
+          "translation": "その登場人物のどんなところが好き？"
         },
         {
           "id": "p47-056-0-r2",
           "author": "Clara Strings",
-          "text": "Little changes can make a big difference.",
-          "translation": "小さな変化で大きく変わることもあるね。",
+          "text": "A good character makes me want to keep reading.",
+          "translation": "魅力的な登場人物がいると読み続けたくなるよね。",
           "delay": 129600000,
           "avatar": "🎻"
         }
@@ -7145,8 +7145,8 @@
           "id": "p47-057-0-r1",
           "author": "Jazz Cat",
           "avatar": "🐈",
-          "text": "You have been busy!",
-          "translation": "忙しそうだね！"
+          "text": "I'm glad you found the last piece.",
+          "translation": "最後のピースが見つかってよかったね。"
         }
       ]
     },
@@ -7162,8 +7162,8 @@
           "id": "p47-058-0-r1",
           "author": "Rosie Pan",
           "avatar": "👩‍🍳",
-          "text": "Take care of yourself too.",
-          "translation": "自分のことも大切にね。"
+          "text": "Was it a happy ending?",
+          "translation": "ハッピーエンドだった？"
         }
       ]
     },
@@ -7179,8 +7179,8 @@
           "id": "p47-059-0-r1",
           "author": "Chloe Spark",
           "avatar": "💄",
-          "text": "At least there is a story to tell!",
-          "translation": "話のネタにはなったね！"
+          "text": "Good luck in the next round!",
+          "translation": "次のラウンドは頑張って！"
         }
       ]
     },
@@ -7196,8 +7196,8 @@
           "id": "p47-060-0-r1",
           "author": "Tenor Turtle",
           "avatar": "🐢",
-          "text": "One thing at a time.",
-          "translation": "一つずつやろう。"
+          "text": "A potato cat sounds adorable!",
+          "translation": "ジャガイモみたいな猫、かわいいね！"
         }
       ]
     },
@@ -7213,8 +7213,8 @@
           "id": "p47-061-0-r1",
           "author": "Coffee Goblin",
           "avatar": "☕",
-          "text": "Maybe a short break would help.",
-          "translation": "少し休むといいかも。"
+          "text": "Can you make it fly even farther?",
+          "translation": "もっと遠くまで飛ばせる？"
         }
       ]
     },
@@ -7230,8 +7230,8 @@
           "id": "p47-062-0-r1",
           "author": "Mellow Moon",
           "avatar": "🌙",
-          "text": "Some days are like that.",
-          "translation": "そういう日もあるよね。"
+          "text": "What color is the scarf?",
+          "translation": "何色のマフラーなの？"
         }
       ]
     },
@@ -7247,14 +7247,14 @@
           "id": "p47-063-0-r1",
           "author": "Wise Owl",
           "avatar": "🦉",
-          "text": "Small steps are still progress.",
-          "translation": "小さな一歩も前進だよ。"
+          "text": "What will you draw with the green pencil?",
+          "translation": "緑の鉛筆で何を描くの？"
         },
         {
           "id": "p47-063-0-r2",
           "author": "Chloe Spark",
-          "text": "At least there is a story to tell!",
-          "translation": "話のネタにはなったね！",
+          "text": "A whole set of colors sounds fun.",
+          "translation": "色がたくさんそろっていると楽しそうだね。",
           "delay": 129600000,
           "avatar": "💄"
         }
@@ -7272,8 +7272,8 @@
           "id": "p47-064-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "That reminds me of yesterday.",
-          "translation": "昨日のことを思い出した。"
+          "text": "Were the white lines shiny?",
+          "translation": "白い線は光っていた？"
         }
       ]
     },
@@ -7289,8 +7289,8 @@
           "id": "p47-065-0-r1",
           "author": "Jazz Cat",
           "avatar": "🐈",
-          "text": "You have been busy!",
-          "translation": "忙しそうだね！"
+          "text": "Maybe it's hiding between two books.",
+          "translation": "本と本の間に隠れているかも。"
         }
       ]
     },
@@ -7306,8 +7306,8 @@
           "id": "p47-066-0-r1",
           "author": "Jazz Cat",
           "avatar": "🐈",
-          "text": "You have been busy!",
-          "translation": "忙しそうだね！"
+          "text": "Oh no! Is your knee okay?",
+          "translation": "大変！膝は大丈夫？"
         }
       ]
     },
@@ -7323,8 +7323,8 @@
           "id": "p47-067-0-r1",
           "author": "Rosie Pan",
           "avatar": "👩‍🍳",
-          "text": "Take care of yourself too.",
-          "translation": "自分のことも大切にね。"
+          "text": "Can you still read your notes?",
+          "translation": "まだノートは読める？"
         }
       ]
     },
@@ -7340,8 +7340,8 @@
           "id": "p47-068-0-r1",
           "author": "Chloe Spark",
           "avatar": "💄",
-          "text": "At least there is a story to tell!",
-          "translation": "話のネタにはなったね！"
+          "text": "I hope your hands are warm now.",
+          "translation": "今は手が温まっているといいね。"
         }
       ]
     },
@@ -7374,14 +7374,14 @@
           "id": "p47-070-0-r1",
           "author": "Coffee Goblin",
           "avatar": "☕",
-          "text": "Maybe a short break would help.",
-          "translation": "少し休むといいかも。"
+          "text": "At least you know where to look!",
+          "translation": "少なくとも探す場所はわかるね！"
         },
         {
           "id": "p47-070-0-r2",
           "author": "Jazz Cat",
-          "text": "You have been busy!",
-          "translation": "忙しそうだね！",
+          "text": "Your shoe is a funny place for keys.",
+          "translation": "靴に鍵が入るなんて面白いね。",
           "delay": 129600000,
           "avatar": "🐈"
         }
@@ -7399,8 +7399,8 @@
           "id": "p47-071-0-r1",
           "author": "Mellow Moon",
           "avatar": "🌙",
-          "text": "Some days are like that.",
-          "translation": "そういう日もあるよね。"
+          "text": "A short nap can work wonders.",
+          "translation": "短い昼寝で驚くほど元気になることがあるよね。"
         }
       ]
     },
@@ -7416,8 +7416,8 @@
           "id": "p47-072-0-r1",
           "author": "Wise Owl",
           "avatar": "🦉",
-          "text": "Small steps are still progress.",
-          "translation": "小さな一歩も前進だよ。"
+          "text": "Enjoy your quiet moment.",
+          "translation": "静かなひとときを楽しんでね。"
         }
       ]
     },
@@ -7433,8 +7433,8 @@
           "id": "p47-073-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "That reminds me of yesterday.",
-          "translation": "昨日のことを思い出した。"
+          "text": "Clean glasses make such a difference.",
+          "translation": "眼鏡をきれいにすると全然違うよね。"
         }
       ]
     },
@@ -7450,8 +7450,8 @@
           "id": "p47-074-0-r1",
           "author": "Bookish Fox",
           "avatar": "📚",
-          "text": "I hope tomorrow is a little easier.",
-          "translation": "明日は少し楽だといいね。"
+          "text": "A little sunshine feels good.",
+          "translation": "少し日を浴びると気持ちいいよね。"
         }
       ]
     },
@@ -7467,8 +7467,8 @@
           "id": "p47-075-0-r1",
           "author": "Jazz Cat",
           "avatar": "🐈",
-          "text": "You have been busy!",
-          "translation": "忙しそうだね！"
+          "text": "I'm glad stretching helped.",
+          "translation": "ストレッチが役に立ってよかったね。"
         }
       ]
     },
@@ -7484,8 +7484,8 @@
           "id": "p47-076-0-r1",
           "author": "Ollie",
           "avatar": "💡",
-          "text": "Was the shop busy?",
-          "translation": "お店は混んでた？"
+          "text": "Good thing you caught it early.",
+          "translation": "早く気づいてよかったね。"
         }
       ]
     },
@@ -7501,14 +7501,14 @@
           "id": "p47-077-0-r1",
           "author": "Lily Pop",
           "avatar": "🎤",
-          "text": "That sounds fun!",
-          "translation": "楽しそう！"
+          "text": "What a nice surprise!",
+          "translation": "嬉しいサプライズだね！"
         },
         {
           "id": "p47-077-0-r2",
           "author": "Coffee Goblin",
-          "text": "Shopping can be its own little trip.",
-          "translation": "買い物って小さな旅みたいだよね。",
+          "text": "Put it toward your next coffee!",
+          "translation": "次のコーヒー代の足しにしなよ！",
           "delay": 129600000,
           "avatar": "☕"
         }
@@ -7526,8 +7526,8 @@
           "id": "p47-078-0-r1",
           "author": "Chloe Spark",
           "avatar": "💄",
-          "text": "Did you find what you wanted?",
-          "translation": "欲しいものは見つかった？"
+          "text": "Can you exchange them?",
+          "translation": "交換できるの？"
         }
       ]
     },
@@ -7543,8 +7543,8 @@
           "id": "p47-079-0-r1",
           "author": "Bookish Fox",
           "avatar": "📚",
-          "text": "I love finding little shops.",
-          "translation": "小さなお店を見つけるのって好き。"
+          "text": "Did you know the song?",
+          "translation": "知っている曲だった？"
         }
       ]
     },
@@ -7560,8 +7560,8 @@
           "id": "p47-080-0-r1",
           "author": "Coffee Goblin",
           "avatar": "☕",
-          "text": "Shopping can be its own little trip.",
-          "translation": "買い物って小さな旅みたいだよね。"
+          "text": "What did it say?",
+          "translation": "何て書いてあったの？"
         }
       ]
     },
@@ -7577,8 +7577,8 @@
           "id": "p47-081-0-r1",
           "author": "Tenor Turtle",
           "avatar": "🐢",
-          "text": "It is nice to take your time choosing.",
-          "translation": "じっくり選ぶのもいいよね。"
+          "text": "Ten quiet minutes can feel wonderful.",
+          "translation": "静かな10分間って気持ちいいよね。"
         }
       ]
     },
@@ -7594,8 +7594,8 @@
           "id": "p47-082-0-r1",
           "author": "Mika Reed",
           "avatar": "🎷",
-          "text": "I love a good surprise at the shops.",
-          "translation": "お店で思いがけない発見があると嬉しい。"
+          "text": "Maybe the wind carried the sound.",
+          "translation": "風が音を運んできたのかもね。"
         }
       ]
     },
@@ -7611,8 +7611,8 @@
           "id": "p47-083-0-r1",
           "author": "Chloe Spark",
           "avatar": "💄",
-          "text": "That must have caught your eye!",
-          "translation": "目を引かれたんだろうね！"
+          "text": "What kind of fruit was it?",
+          "translation": "どんな果物だったの？"
         }
       ]
     },
@@ -7628,14 +7628,14 @@
           "id": "p47-084-0-r1",
           "author": "Rosie Pan",
           "avatar": "👩‍🍳",
-          "text": "Thanks for sharing that moment.",
-          "translation": "その時間を共有してくれてありがとう。"
+          "text": "Sunflowers always make me smile.",
+          "translation": "ひまわりを見るといつも笑顔になるよ。"
         },
         {
           "id": "p47-084-0-r2",
           "author": "Mika Reed",
-          "text": "I love moments like that.",
-          "translation": "そういう瞬間が好き。",
+          "text": "Did you buy any flowers?",
+          "translation": "何か花を買った？",
           "delay": 129600000,
           "avatar": "🎷"
         }

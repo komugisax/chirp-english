@@ -1,4 +1,4 @@
-## Version 4.9.0
+## Version 4.9.1
 Two new elapsed-day stories (14 and 15 chapters), Christmas 2026 (7 chapters, Japan dates), optional story choices, author-aware feed selection and 27 delayed replies. Existing IDs and storage keys are retained.
 
 # 🐦 Chirp English
@@ -27,7 +27,7 @@ Chirp English is a free-to-use, personal English-learning web app. Read short po
 
 ## Using and updating
 
-Chirp English is a static website intended for GitHub Pages or another static host; a Node.js server is not required to run it. Upload **all 17 files** from the Ver.4.9.0 ZIP together, preserving filenames and relative paths. [Japanese guide](guide.html) is available in the app, with a one-time guide prompt for new users.
+Chirp English is a static website intended for GitHub Pages or another static host; a Node.js server is not required to run it. Upload **all 17 files** from the Ver.4.9.1 ZIP together, preserving filenames and relative paths. [Japanese guide](guide.html) is available in the app, with a one-time guide prompt for new users.
 
 Before replacing files, use **Settings → Export save data** to back up your progress. If necessary, restore it with **Import save data**. Reading history, selected posts, profile choices, and other preferences are stored in the browser's localStorage using the existing key `chirp-english-v3`. Clearing site data or changing browsers/devices can lose locally stored progress. Existing exported saves and post/reply IDs are designed to remain compatible. Browser caching or GitHub Pages publishing delays may mean that changes do not appear immediately.
 
@@ -133,3 +133,6 @@ Some specific post likes can unlock a related DM.
 ## Version 4.8.4
 - Added daily conversations for underrepresented characters in Normal and Easy feeds.
 - Aligned Translate and Like buttons in replies to your own posts.
+
+### 4.9.1
+Revised 97 contextual replies in Normal and Easy. New story arcs take priority in the feed; viewed story cards advance on Load more. Old unread story replies remain accessible in Stories rather than resurfacing as new.
